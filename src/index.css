@@ -24,10 +24,12 @@
     font-family: var(--font-sans);
     background-color: #ffffff;
     color: #111827;
+    overflow-x: clip;
   }
 
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
   }
 
   h1, h2, h3, .font-display {

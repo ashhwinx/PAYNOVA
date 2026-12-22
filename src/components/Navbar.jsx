@@ -1,18 +1,30 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { ChevronDown, Menu, X, ShieldCheck, Zap, Sparkles, BarChart3, BookOpen, HelpCircle, Users, FileCode2 } from 'lucide-react';
+import {
+  CaretDown,
+  List,
+  X,
+  ShieldCheck,
+  Lightning,
+  Sparkle,
+  ChartBar,
+  BookOpen,
+  Question,
+  Users,
+  Code,
+} from '@phosphor-icons/react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { PaystraLogo } from './PaystraLogo';
 
 const FEATURE_LINKS = [
   { label: 'Smart Wallet', desc: 'Organize cards & balances', href: '#features', icon: ShieldCheck },
-  { label: 'Instant Transfers', desc: 'Send funds in seconds', href: '#features', icon: Zap },
-  { label: 'AI Spending Insights', desc: 'Smart savings tips', href: '#features', icon: Sparkles },
-  { label: 'Real-Time Analytics', desc: 'Live cash flow charts', href: '#features', icon: BarChart3 },
+  { label: 'Instant Transfers', desc: 'Send funds in seconds', href: '#features', icon: Lightning },
+  { label: 'AI Spending Insights', desc: 'Smart savings tips', href: '#features', icon: Sparkle },
+  { label: 'Real-Time Analytics', desc: 'Live cash flow charts', href: '#features', icon: ChartBar },
 ];
 
 const RESOURCE_LINKS = [
-  { label: 'Help Center', desc: 'Guides & quick answers', href: '#pricing', icon: HelpCircle },
-  { label: 'Documentation', desc: 'Developer APIs & SDKs', href: '#footer', icon: FileCode2 },
+  { label: 'Help Center', desc: 'Guides & quick answers', href: '#pricing', icon: Question },
+  { label: 'Documentation', desc: 'Developer APIs & SDKs', href: '#footer', icon: Code },
   { label: 'Community', desc: 'Connect with Paynova users', href: '#about', icon: Users },
   { label: 'Blog & Insights', desc: 'Modern finance stories', href: '#footer', icon: BookOpen },
 ];
@@ -37,15 +49,20 @@ export function Navbar({ onOpenModal }) {
   };
 
   return (
-    <header ref={navRef} className="relative z-30 w-full max-w-[1320px] mx-auto px-4 sm:px-8 pt-4 sm:pt-5">
-      <nav className="glass-nav rounded-full h-[58px] px-4 sm:px-6 flex items-center justify-between">
+    <header ref={navRef} className="relative z-30 w-full max-w-[1320px] mx-auto px-3 sm:px-8 pt-3 sm:pt-5">
+      <nav className="glass-nav rounded-full h-[52px] sm:h-[58px] px-3.5 sm:px-6 flex items-center justify-between">
         {/* Left: Brand Logo */}
         <a
           href="#home"
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 rounded-full"
+          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 rounded-full shrink-0"
           aria-label="Paynova Home"
         >
-          <PaystraLogo variant="light" size="md" />
+          <span className="sm:hidden">
+            <PaystraLogo variant="light" size="sm" />
+          </span>
+          <span className="hidden sm:inline-flex">
+            <PaystraLogo variant="light" size="md" />
+          </span>
         </a>
 
         {/* Center: Desktop Nav Links */}
@@ -71,8 +88,10 @@ export function Navbar({ onOpenModal }) {
               className="inline-flex items-center gap-1 h-9 text-[11.5px] font-medium leading-none uppercase tracking-[0.09em] text-white/90 hover:text-white transition-colors cursor-pointer"
             >
               Features
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${
+              <CaretDown
+                size={13}
+                weight="bold"
+                className={`transition-transform duration-200 ${
                   openMenu === 'features' ? 'rotate-180' : ''
                 }`}
               />
@@ -96,7 +115,7 @@ export function Navbar({ onOpenModal }) {
                         className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-[#F4F8FF] transition-colors group"
                       >
                         <span className="w-8 h-8 rounded-lg bg-[#EAF4FF] text-[#0081F1] flex items-center justify-center shrink-0 group-hover:bg-[#0081F1] group-hover:text-white transition-colors">
-                          <Icon className="w-4 h-4" />
+                          <Icon size={17} weight="duotone" />
                         </span>
                         <span>
                           <span className="block text-[13px] font-semibold text-[#111827]">
@@ -120,8 +139,10 @@ export function Navbar({ onOpenModal }) {
               className="inline-flex items-center gap-1 h-9 text-[11.5px] font-medium leading-none uppercase tracking-[0.09em] text-white/90 hover:text-white transition-colors cursor-pointer"
             >
               Resources
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${
+              <CaretDown
+                size={13}
+                weight="bold"
+                className={`transition-transform duration-200 ${
                   openMenu === 'resources' ? 'rotate-180' : ''
                 }`}
               />
@@ -145,7 +166,7 @@ export function Navbar({ onOpenModal }) {
                         className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-[#F4F8FF] transition-colors group"
                       >
                         <span className="w-8 h-8 rounded-lg bg-[#EAF4FF] text-[#0081F1] flex items-center justify-center shrink-0 group-hover:bg-[#0081F1] group-hover:text-white transition-colors">
-                          <Icon className="w-4 h-4" />
+                          <Icon size={17} weight="duotone" />
                         </span>
                         <span>
                           <span className="block text-[13px] font-semibold text-[#111827]">
@@ -163,7 +184,7 @@ export function Navbar({ onOpenModal }) {
         </div>
 
         {/* Right: Login CTA + Mobile Toggle */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           <button
             type="button"
             onClick={() => onOpenModal('login')}
@@ -175,10 +196,10 @@ export function Navbar({ onOpenModal }) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors cursor-pointer"
+            className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/18 border border-white/25 text-white hover:bg-white/28 transition-colors cursor-pointer"
             aria-label="Toggle navigation menu"
           >
-            {mobileOpen ? <X className="w-4.5 h-4.5" /> : <Menu className="w-4.5 h-4.5" />}
+            {mobileOpen ? <X size={18} weight="bold" /> : <List size={19} weight="bold" />}
           </button>
         </div>
       </nav>
@@ -191,7 +212,7 @@ export function Navbar({ onOpenModal }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden mt-2.5 rounded-2xl bg-white p-4 shadow-[0_24px_50px_-14px_rgba(10,55,115,0.28)] border border-slate-100 flex flex-col gap-2"
+            className="md:hidden mt-2.5 rounded-2xl bg-white p-3.5 shadow-[0_24px_50px_-14px_rgba(10,55,115,0.28)] border border-slate-100 flex flex-col gap-1"
           >
             {[
               { label: 'Home', href: '#home' },
@@ -204,7 +225,7 @@ export function Navbar({ onOpenModal }) {
                 key={item.label}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="px-3 py-2.5 rounded-xl text-[14px] font-medium text-[#111827] hover:bg-[#F4F8FF] hover:text-[#0081F1] transition-colors"
+                className="px-3.5 py-2.5 rounded-xl text-[14px] font-medium text-[#111827] hover:bg-[#F4F8FF] hover:text-[#0081F1] transition-colors"
               >
                 {item.label}
               </a>
@@ -225,4 +246,3 @@ export function Navbar({ onOpenModal }) {
     </header>
   );
 }
-

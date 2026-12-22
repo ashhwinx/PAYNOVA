@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Coffee, Plane, Landmark, ChevronRight } from 'lucide-react';
+import { Coffee, AirplaneTilt, Bank, CaretRight } from '@phosphor-icons/react';
 import { SectionHeader } from './SectionHeader';
 
 const TRANSACTIONS = [
@@ -14,7 +14,7 @@ const TRANSACTIONS = [
   },
   {
     id: 'flight',
-    icon: Plane,
+    icon: AirplaneTilt,
     title: 'Flight to Spain',
     time: 'Jun 30, 11:30 PM',
     amount: '-$320.00',
@@ -22,7 +22,7 @@ const TRANSACTIONS = [
   },
   {
     id: 'salary',
-    icon: Landmark,
+    icon: Bank,
     title: 'Salary',
     time: 'Jun 25, 09:00 AM',
     amount: '+$2,500.00',
@@ -98,8 +98,8 @@ function PartnerLogos() {
 
 export function AboutSection({ onOpenModal }) {
   return (
-    <section id="about" className="w-full px-3 sm:px-4">
-      <div className="w-full bg-[#F7F7F8] rounded-[24px] sm:rounded-[30px] py-16 sm:py-22 px-4 sm:px-8">
+    <section id="about" className="w-full px-2 sm:px-4">
+      <div className="w-full bg-[#F7F7F8] rounded-[22px] sm:rounded-[30px] py-14 sm:py-22 px-4 sm:px-8 overflow-hidden">
         <div className="max-w-[1200px] mx-auto">
         <SectionHeader
           eyebrow="About Us"
@@ -110,31 +110,31 @@ export function AboutSection({ onOpenModal }) {
         {/* Bento Grid */}
         <div className="mt-12 sm:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 max-w-[1060px] mx-auto items-stretch">
           {/* Left Column Stats */}
-          <div className="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-4 sm:gap-5">
+          <div className="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-3 sm:gap-5">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45 }}
-              className="bg-white rounded-[22px] p-6 sm:p-7 flex flex-col justify-between min-h-[168px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
+              className="bg-white rounded-[18px] sm:rounded-[22px] p-4.5 sm:p-7 flex flex-col justify-between min-h-[126px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
             >
-              <p className="font-display text-[36px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
+              <p className="font-display text-[28px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
                 500K+
               </p>
-              <p className="text-[13px] font-medium text-[#6B7280] mt-8">Happy Users</p>
+              <p className="text-[12px] sm:text-[13px] font-medium text-[#6B7280] mt-5 sm:mt-8">Happy Users</p>
             </motion.div>
 
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45, delay: 0.08 }}
-              className="bg-white rounded-[22px] p-6 sm:p-7 flex flex-col justify-between min-h-[168px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
+              className="bg-white rounded-[18px] sm:rounded-[22px] p-4.5 sm:p-7 flex flex-col justify-between min-h-[126px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
             >
-              <p className="font-display text-[36px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
+              <p className="font-display text-[28px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
                 $2.5B+
               </p>
-              <p className="text-[13px] font-medium text-[#6B7280] mt-8">
+              <p className="text-[12px] sm:text-[13px] font-medium text-[#6B7280] mt-5 sm:mt-8">
                 Transactions Processed
               </p>
             </motion.div>
@@ -191,7 +191,7 @@ export function AboutSection({ onOpenModal }) {
                     >
                       <div className="flex items-center gap-2.5 min-w-0">
                         <span className="w-8 h-8 rounded-full bg-[#EAF4FF] text-[#0081F1] flex items-center justify-center shrink-0">
-                          <Icon className="w-3.5 h-3.5" strokeWidth={2} />
+                          <Icon size={15} weight="duotone" />
                         </span>
                         <div className="min-w-0">
                           <p className="text-[12px] font-semibold text-[#111827] truncate leading-tight">
@@ -208,7 +208,7 @@ export function AboutSection({ onOpenModal }) {
                         >
                           {tx.amount}
                         </span>
-                        <ChevronRight className="w-3.5 h-3.5 text-[#9CA3AF]" />
+                        <CaretRight size={13} weight="bold" className="text-[#9CA3AF]" />
                       </div>
                     </div>
                   );
@@ -218,18 +218,18 @@ export function AboutSection({ onOpenModal }) {
           </motion.div>
 
           {/* Right Column Stats */}
-          <div className="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-4 sm:gap-5">
+          <div className="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-3 sm:gap-5">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45, delay: 0.04 }}
-              className="bg-white rounded-[22px] p-6 sm:p-7 flex flex-col justify-between min-h-[168px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
+              className="bg-white rounded-[18px] sm:rounded-[22px] p-4.5 sm:p-7 flex flex-col justify-between min-h-[126px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
             >
-              <p className="font-display text-[36px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
+              <p className="font-display text-[28px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
                 4.9/5
               </p>
-              <p className="text-[13px] font-medium text-[#6B7280] mt-8">
+              <p className="text-[12px] sm:text-[13px] font-medium text-[#6B7280] mt-5 sm:mt-8">
                 Average User Rating
               </p>
             </motion.div>
@@ -237,14 +237,14 @@ export function AboutSection({ onOpenModal }) {
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.25 }}
+              viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45, delay: 0.12 }}
-              className="bg-white rounded-[22px] p-6 sm:p-7 flex flex-col justify-between min-h-[168px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
+              className="bg-white rounded-[18px] sm:rounded-[22px] p-4.5 sm:p-7 flex flex-col justify-between min-h-[126px] sm:min-h-[195px] border border-slate-100/80 shadow-[0_6px_20px_-10px_rgba(17,24,39,0.06)]"
             >
-              <p className="font-display text-[36px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
+              <p className="font-display text-[28px] sm:text-[42px] font-medium tracking-[-0.03em] text-[#111827] tabular-nums leading-none">
                 120+
               </p>
-              <p className="text-[13px] font-medium text-[#6B7280] mt-8">
+              <p className="text-[12px] sm:text-[13px] font-medium text-[#6B7280] mt-5 sm:mt-8">
                 Banking Partners
               </p>
             </motion.div>

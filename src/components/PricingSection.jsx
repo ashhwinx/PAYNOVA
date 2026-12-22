@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Check } from 'lucide-react';
+import { Check } from '@phosphor-icons/react';
 import { SectionHeader } from './SectionHeader';
 
 const PLANS = [
@@ -83,7 +83,7 @@ export function PricingSection({ onOpenModal }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className={`relative rounded-[24px] p-7 sm:p-8 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 ${
+            className={`relative rounded-[22px] sm:rounded-[24px] p-6 sm:p-8 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 ${
               plan.highlighted
                 ? 'paystra-pricing-pro text-white border-[5px] border-white ring-1 ring-[#BFDBFE]/60'
                 : 'bg-white text-[#111827] border border-slate-200/75 shadow-[0_14px_34px_-18px_rgba(17,24,39,0.08)]'
@@ -118,7 +118,7 @@ export function PricingSection({ onOpenModal }) {
               {/* Price */}
               <div className="mt-8 mb-7 flex items-baseline justify-center gap-1">
                 <span
-                  className={`font-display text-[56px] sm:text-[62px] font-semibold tracking-[-0.04em] leading-none tabular-nums ${
+                  className={`font-display text-[48px] sm:text-[62px] font-semibold tracking-[-0.04em] leading-none tabular-nums ${
                     plan.highlighted ? 'text-white' : 'text-[#111827]'
                   }`}
                 >
@@ -151,7 +151,7 @@ export function PricingSection({ onOpenModal }) {
                           : 'bg-[#0E86FA] text-white'
                       }`}
                     >
-                      <Check className="w-3 h-3" strokeWidth={3} />
+                      <Check size={12} weight="bold" />
                     </span>
                     <span
                       className={`text-[14px] font-medium ${

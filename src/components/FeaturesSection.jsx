@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  ChevronRight,
+  CaretRight,
   Check,
-  ArrowLeftRight,
-  Sparkles,
-  MoreVertical,
-} from 'lucide-react';
+  ArrowsDownUp,
+  Sparkle,
+  DotsThreeVertical,
+} from '@phosphor-icons/react';
 import {
   ResponsiveContainer,
   BarChart,
@@ -72,23 +72,23 @@ export function FeaturesSection() {
         }
       />
 
-      <div className="mt-12 sm:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
+      <div className="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
         {/* 1. Smart Wallet Management */}
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.5 }}
-          className="bg-[#F7F7F8] rounded-[26px] p-6 sm:p-8 flex flex-col justify-between min-h-[420px] sm:min-h-[465px]"
+          className="bg-[#F7F7F8] rounded-[22px] sm:rounded-[26px] p-5 sm:p-8 flex flex-col justify-between min-h-[395px] sm:min-h-[465px] overflow-hidden"
         >
           {/* Visual Mockup */}
-          <div className="relative flex items-center justify-center pt-5 pb-10 flex-1">
+          <div className="relative flex items-center justify-center pt-4 sm:pt-5 pb-8 sm:pb-10 flex-1">
             {/* Fanned Back Cards */}
-            <div className="absolute w-[245px] sm:w-[278px] h-[256px] rounded-[22px] bg-white/80 border border-white shadow-[0_14px_30px_-14px_rgba(17,24,39,0.09)] -rotate-[8deg] translate-y-2.5" />
-            <div className="absolute w-[245px] sm:w-[278px] h-[256px] rounded-[22px] bg-white/90 border border-white shadow-[0_14px_30px_-14px_rgba(17,24,39,0.09)] rotate-[7deg] translate-y-2.5" />
+            <div className="absolute w-[220px] sm:w-[278px] h-[238px] sm:h-[256px] rounded-[22px] bg-white/80 border border-white shadow-[0_14px_30px_-14px_rgba(17,24,39,0.09)] -rotate-[8deg] translate-y-2.5" />
+            <div className="absolute w-[220px] sm:w-[278px] h-[238px] sm:h-[256px] rounded-[22px] bg-white/90 border border-white shadow-[0_14px_30px_-14px_rgba(17,24,39,0.09)] rotate-[7deg] translate-y-2.5" />
 
             {/* Front Wallet Card */}
-            <div className="relative z-10 w-full max-w-[295px] bg-white rounded-[22px] p-5 shadow-[0_22px_48px_-16px_rgba(17,24,39,0.12)] border border-slate-100">
+            <div className="relative z-10 w-full max-w-[275px] sm:max-w-[295px] bg-white rounded-[20px] sm:rounded-[22px] p-4.5 sm:p-5 shadow-[0_22px_48px_-16px_rgba(17,24,39,0.12)] border border-slate-100">
               <p className="text-[11px] font-medium text-[#8B95A5]">Total Balance</p>
               <p className="font-display text-[26px] font-semibold text-[#111827] tracking-[-0.03em] tabular-nums mt-0.5">
                 $12,480.00
@@ -111,9 +111,9 @@ export function FeaturesSection() {
                   <span className="font-display font-extrabold italic text-[14px] tracking-wider">
                     VISA
                   </span>
-                  <div className="flex items-center gap-2 text-[11px] font-medium tracking-[0.1em] tabular-nums">
-                    <span>•••• •••• 2413</span>
-                    <ChevronRight className="w-3.5 h-3.5 text-white/80" />
+                  <div className="flex items-center gap-1.5 text-[10.5px] sm:text-[11px] font-medium tracking-[0.08em] tabular-nums">
+                    <span>•••• 2413</span>
+                    <CaretRight size={13} weight="bold" className="text-white/80" />
                   </div>
                 </button>
 
@@ -132,9 +132,9 @@ export function FeaturesSection() {
                     <span className="w-4.5 h-4.5 rounded-full bg-[#EB001B] inline-block" />
                     <span className="w-4.5 h-4.5 rounded-full bg-[#F79E1B]/90 inline-block -ml-2" />
                   </span>
-                  <div className="flex items-center gap-2 text-[11px] font-medium tracking-[0.1em] tabular-nums">
-                    <span>•••• •••• 4512</span>
-                    <ChevronRight className="w-3.5 h-3.5 text-white/80" />
+                  <div className="flex items-center gap-1.5 text-[10.5px] sm:text-[11px] font-medium tracking-[0.08em] tabular-nums">
+                    <span>•••• 4512</span>
+                    <CaretRight size={13} weight="bold" className="text-white/80" />
                   </div>
                 </button>
 
@@ -161,7 +161,7 @@ export function FeaturesSection() {
                         : 'border border-slate-300 text-transparent'
                     }`}
                   >
-                    <Check className="w-2.5 h-2.5" strokeWidth={3.5} />
+                    <Check size={10} weight="bold" />
                   </span>
                 </button>
               </div>
@@ -184,9 +184,9 @@ export function FeaturesSection() {
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.5, delay: 0.08 }}
-          className="bg-[#F7F7F8] rounded-[26px] p-6 sm:p-8 flex flex-col justify-between min-h-[420px] sm:min-h-[465px]"
+          className="bg-[#F7F7F8] rounded-[22px] sm:rounded-[26px] p-5 sm:p-8 flex flex-col justify-between min-h-[395px] sm:min-h-[465px] overflow-hidden"
         >
           {/* Visual Mockup */}
           <div className="relative flex flex-col items-center justify-center pt-5 pb-10 flex-1">
@@ -223,7 +223,7 @@ export function FeaturesSection() {
                   transferPulse ? 'rotate-180 duration-500' : 'duration-300'
                 }`}
               >
-                <ArrowLeftRight className="w-4.5 h-4.5 rotate-90" strokeWidth={2.4} />
+                <ArrowsDownUp size={18} weight="bold" />
               </button>
 
               {/* To Anna Smith Card */}
@@ -252,7 +252,7 @@ export function FeaturesSection() {
                 className="relative z-10 mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-b from-[#2B99FF] to-[#0A84F8] text-white shadow-[0_14px_28px_-8px_rgba(10,132,248,0.58)]"
               >
                 <span className="w-4.5 h-4.5 rounded-full bg-white/25 flex items-center justify-center">
-                  <Check className="w-3 h-3" strokeWidth={3} />
+                  <Check size={11} weight="bold" />
                 </span>
                 <span className="text-[12.5px] font-semibold tracking-[-0.01em]">
                   Transfer Successful!
@@ -277,13 +277,13 @@ export function FeaturesSection() {
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.5 }}
-          className="bg-[#F7F7F8] rounded-[26px] p-6 sm:p-8 flex flex-col justify-between min-h-[420px] sm:min-h-[465px]"
+          className="bg-[#F7F7F8] rounded-[22px] sm:rounded-[26px] p-5 sm:p-8 flex flex-col justify-between min-h-[395px] sm:min-h-[465px] overflow-hidden"
         >
           {/* Visual Mockup */}
-          <div className="relative flex items-center justify-center pt-5 pb-10 flex-1">
-            <div className="relative w-full max-w-[295px]">
+          <div className="relative flex items-center justify-center pt-4 sm:pt-5 pb-8 sm:pb-10 flex-1">
+            <div className="relative w-full max-w-[280px] sm:max-w-[295px]">
               {/* Stacked shadow layers beneath */}
               <div className="absolute -bottom-3 inset-x-4 h-8 rounded-[20px] bg-white/75 border border-white shadow-[0_12px_28px_-14px_rgba(17,24,39,0.08)]" />
               <div className="absolute -bottom-1.5 inset-x-2 h-8 rounded-[20px] bg-white/90 border border-white shadow-[0_12px_28px_-14px_rgba(17,24,39,0.08)]" />
@@ -292,12 +292,12 @@ export function FeaturesSection() {
               <div className="relative z-10 bg-white rounded-[22px] p-5 shadow-[0_22px_48px_-16px_rgba(17,24,39,0.12)] border border-slate-100">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#0081F1]" />
+                    <Sparkle size={16} weight="duotone" className="text-[#0081F1]" />
                     <span className="text-[12.5px] font-semibold text-[#111827]">
                       AI Insight
                     </span>
                   </div>
-                  <MoreVertical className="w-4 h-4 text-[#9CA3AF]" />
+                  <DotsThreeVertical size={17} weight="bold" className="text-[#9CA3AF]" />
                 </div>
 
                 <div className="mt-4">
@@ -347,12 +347,12 @@ export function FeaturesSection() {
 
               {/* Floating Glowing Sparkle FAB */}
               <div
-                className="animate-float-badge absolute -bottom-5 -right-4 z-20 w-[60px] h-[60px] rounded-full flex items-center justify-center text-white shadow-[0_18px_36px_-8px_rgba(14,134,250,0.65)] ring-4 ring-white"
+                className="animate-float-badge absolute -bottom-4 -right-2 sm:-bottom-5 sm:-right-4 z-20 w-[52px] h-[52px] sm:w-[60px] sm:h-[60px] rounded-full flex items-center justify-center text-white shadow-[0_18px_36px_-8px_rgba(14,134,250,0.65)] ring-4 ring-white"
                 style={{
                   background: 'linear-gradient(145deg, #5BB4FF 0%, #0C84FA 100%)',
                 }}
               >
-                <Sparkles className="w-6 h-6" strokeWidth={2.2} />
+                <Sparkle size={22} weight="fill" />
               </div>
             </div>
           </div>
@@ -373,9 +373,9 @@ export function FeaturesSection() {
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.5, delay: 0.08 }}
-          className="bg-[#F7F7F8] rounded-[26px] p-6 sm:p-8 flex flex-col justify-between min-h-[420px] sm:min-h-[465px] overflow-hidden"
+          className="bg-[#F7F7F8] rounded-[22px] sm:rounded-[26px] p-5 sm:p-8 flex flex-col justify-between min-h-[395px] sm:min-h-[465px] overflow-hidden"
         >
           {/* Visual Mockup */}
           <div className="relative flex items-center justify-center pt-5 pb-10 flex-1 overflow-hidden">

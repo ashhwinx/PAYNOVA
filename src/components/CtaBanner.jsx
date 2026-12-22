@@ -1,17 +1,17 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ChevronsRight } from 'lucide-react';
+import { CaretDoubleRight } from '@phosphor-icons/react';
 import { PaystraMark } from './PaystraLogo';
 
 export function CtaBanner({ onOpenModal }) {
   return (
-    <section className="w-full px-3 sm:px-4 pt-12 pb-6">
+    <section className="w-full px-2 sm:px-4 pt-10 sm:pt-12 pb-6">
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
-        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="relative overflow-hidden rounded-[24px] sm:rounded-[30px] paystra-cta-sky w-full px-5 py-20 sm:py-26 text-center"
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+        className="relative overflow-hidden rounded-[22px] sm:rounded-[30px] paystra-cta-sky w-full px-4 sm:px-6 py-16 sm:py-24 text-center"
       >
         {/* Dreamy top-right sunbeam cloud glow */}
         <div
@@ -23,12 +23,12 @@ export function CtaBanner({ onOpenModal }) {
         />
 
         {/* Crisp Photorealistic Cumulus Cloud Bank PNG along bottom (unclipped natural height!) */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 w-full flex items-end justify-center">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 w-full overflow-hidden flex items-end justify-center">
           <img
             src="/images/clouds-cta.png"
             alt=""
             aria-hidden="true"
-            className="w-full min-w-[1050px] h-auto block select-none"
+            className="w-full min-w-[700px] sm:min-w-[1050px] h-auto block select-none"
           />
         </div>
 
@@ -39,30 +39,30 @@ export function CtaBanner({ onOpenModal }) {
             <PaystraMark className="w-7 h-7" color="#FFFFFF" />
           </div>
 
-          <h2 className="font-display text-[30px] sm:text-[40px] lg:text-[44px] font-semibold text-white tracking-[-0.03em] leading-[1.14]">
+          <h2 className="font-display text-[26px] sm:text-[40px] lg:text-[44px] font-semibold text-white tracking-[-0.03em] leading-[1.15]">
             Your Smarter Wallet Starts Today
           </h2>
 
-          <p className="mt-4 text-[14.5px] sm:text-[16px] leading-[1.6] text-white/90 max-w-[500px] mx-auto">
+          <p className="mt-3.5 sm:mt-4 text-[13.5px] sm:text-[16px] leading-[1.58] text-white/90 max-w-[500px] mx-auto">
             Join thousands of users who trust Paynova to manage payments, track
             spending, and grow their finances with confidence.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <div className="mt-7 sm:mt-8 flex items-center justify-center gap-2.5 sm:gap-3.5">
             <button
               type="button"
               onClick={() => onOpenModal('get-started')}
-              className="h-[46px] px-7 rounded-full bg-white text-[#0081F1] text-[12px] font-bold uppercase tracking-[0.07em] shadow-[0_14px_30px_-8px_rgba(0,66,162,0.32)] hover:bg-[#F3F9FF] active:scale-[0.98] transition-all cursor-pointer"
+              className="h-[42px] sm:h-[46px] px-5 sm:px-7 rounded-full bg-white text-[#0081F1] text-[11px] sm:text-[12px] font-bold uppercase tracking-[0.06em] shadow-[0_14px_30px_-8px_rgba(0,66,162,0.32)] hover:bg-[#F3F9FF] active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
             >
               Get Started
             </button>
             <button
               type="button"
               onClick={() => onOpenModal('demo')}
-              className="glass-btn h-[46px] px-6 rounded-full text-white text-[12px] font-semibold uppercase tracking-[0.07em] inline-flex items-center gap-1.5 active:scale-[0.98] transition-all cursor-pointer"
+              className="glass-btn h-[42px] sm:h-[46px] px-4.5 sm:px-6 rounded-full text-white text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.06em] inline-flex items-center gap-1.5 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
             >
               Watch Demo
-              <ChevronsRight className="w-4 h-4" />
+              <CaretDoubleRight size={14} weight="bold" />
             </button>
           </div>
         </div>

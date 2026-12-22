@@ -35,7 +35,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, classNa
       </div>
 
       <h2
-        className={`font-display text-[32px] sm:text-[40px] lg:text-[44px] font-semibold tracking-[-0.03em] leading-[1.12] ${
+        className={`font-display text-[28px] sm:text-[40px] lg:text-[44px] font-semibold tracking-[-0.03em] leading-[1.14] px-1 ${
           light ? 'text-white' : 'text-[#111827]'
         }`}
       >
@@ -44,7 +44,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, classNa
 
       {subtitle && (
         <p
-          className={`mt-4 text-[14.5px] sm:text-[15.5px] leading-[1.6] max-w-[560px] mx-auto ${
+          className={`mt-3.5 sm:mt-4 text-[13.5px] sm:text-[15.5px] leading-[1.58] max-w-[560px] mx-auto px-1 ${
             light ? 'text-white/85' : 'text-[#5B6472]'
           }`}
         >

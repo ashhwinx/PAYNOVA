@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { X, CheckCircle2, Play, ArrowRight } from 'lucide-react';
+import { X, CheckCircle, Play, ArrowRight } from '@phosphor-icons/react';
 import { PaystraLogo } from './PaystraLogo';
 
 export function InteractiveModal({ modal, onClose }) {
@@ -56,7 +56,7 @@ function ModalContent({ modal, onClose }) {
               aria-label="Close modal"
               className="absolute top-5 right-5 w-8 h-8 rounded-full bg-[#F4F5F7] text-[#4B5563] hover:bg-[#E5E7EB] flex items-center justify-center transition-colors cursor-pointer"
             >
-              <X className="w-4 h-4" />
+              <X size={15} weight="bold" />
             </button>
 
             <PaystraLogo variant="dark" size="sm" />
@@ -80,7 +80,7 @@ function ModalContent({ modal, onClose }) {
                   />
                   <div className="relative z-10 flex flex-col items-center">
                     <span className="w-14 h-14 rounded-full bg-white text-[#0081F1] flex items-center justify-center shadow-[0_14px_30px_-6px_rgba(0,60,150,0.38)]">
-                      <Play className="w-5.5 h-5.5 ml-0.5 fill-current" />
+                      <Play size={22} weight="fill" className="ml-0.5" />
                     </span>
                     <span className="mt-3 text-[12px] font-semibold tracking-wide text-white/95">
                       Interactive Walkthrough · 1:24
@@ -99,7 +99,7 @@ function ModalContent({ modal, onClose }) {
             ) : submitted ? (
               <div className="mt-6 text-center py-4">
                 <span className="mx-auto w-12 h-12 rounded-full bg-[#E8F8EE] text-[#16A34A] flex items-center justify-center">
-                  <CheckCircle2 className="w-6 h-6" />
+                  <CheckCircle size={26} weight="duotone" />
                 </span>
                 <h3 className="mt-4 font-display text-[21px] font-semibold text-[#111827]">
                   You&apos;re all set!
@@ -176,7 +176,7 @@ function ModalContent({ modal, onClose }) {
                     : modal.type === 'sales'
                     ? 'Request Demo'
                     : 'Get Started Free'}
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <ArrowRight size={14} weight="bold" />
                 </button>
               </form>
             )}

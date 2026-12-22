@@ -1,6 +1,6 @@
 # Paynova
 
-Modern fintech landing page built with React, Vite, Tailwind CSS v4, Framer Motion, Recharts, Lucide React, and Phosphor Icons.
+Modern fintech landing page built with React, Vite, Tailwind CSS v4, Framer Motion, Recharts, and Phosphor Icons.
 
 ## Features
 - Sky-blue hero with layered cumulus clouds, frosted glass pill navbar, and interactive dashboard UI cards

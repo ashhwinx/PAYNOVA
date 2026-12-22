@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin, Mail, Phone } from 'lucide-react';
+import { MapPin, EnvelopeSimple, Phone } from '@phosphor-icons/react';
 import { PaystraLogo } from './PaystraLogo';
 
 const FOOTER_COLUMNS = [
@@ -63,17 +63,17 @@ export function Footer() {
 
             <ul className="mt-6 space-y-2.5 text-[13px] text-[#374151] font-medium">
               <li className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#111827] shrink-0" strokeWidth={1.9} />
+                <MapPin size={16} weight="duotone" className="text-[#111827] shrink-0" />
                 <span>123 Paynova, New York, USA</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#111827] shrink-0" strokeWidth={1.9} />
+                <EnvelopeSimple size={16} weight="duotone" className="text-[#111827] shrink-0" />
                 <a href="mailto:support@paynova.com" className="hover:text-[#0081F1] transition-colors">
                   support@paynova.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#111827] shrink-0" strokeWidth={1.9} />
+                <Phone size={16} weight="duotone" className="text-[#111827] shrink-0" />
                 <a href="tel:+18001234567" className="hover:text-[#0081F1] transition-colors tabular-nums">
                   +1 (800) 123-4567
                 </a>
@@ -133,10 +133,10 @@ export function Footer() {
         </div>
 
         {/* Giant Watermark Wordmark */}
-        <div className="mt-14 sm:mt-16 pt-2 flex justify-center overflow-hidden">
+        <div className="mt-12 sm:mt-16 pt-2 flex justify-center overflow-hidden">
           <span
             aria-hidden="true"
-            className="paystra-watermark font-display font-medium text-[clamp(76px,22vw,295px)] whitespace-nowrap"
+            className="paystra-watermark font-display font-medium text-[clamp(62px,20vw,295px)] whitespace-nowrap"
           >
             Paynova
           </span>
